@@ -26,3 +26,4 @@ h2 { font-size: 1.2rem; }
 .instructions { margin-top: 1rem; }
 .policy { max-width: 49rem; margin-inline: auto; }
 .policy h2 { margin-top: 1.65rem; }
+.policy h3 { font-size: 1rem; line-height: 1.35; }
